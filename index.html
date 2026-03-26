@@ -3,163 +3,160 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Revive Construction | Auckland's Trusted Builder</title>
-<meta name="description" content="Revive Construction — Auckland residential and commercial builders. Quality workmanship, on time, on budget.">
+<title>Revive Construction | Auckland Residential Builders</title>
+<meta name="description" content="Revive Construction — Auckland based residential builders specialising in renovations, extensions, and new builds. Quality work, honest pricing.">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'Inter',sans-serif;color:#1a1a1a;background:#fff;line-height:1.6}
+body{font-family:'Inter',sans-serif;color:#1f1f1f;background:#fff;line-height:1.6}
 
 /* NAV */
-nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px 5%;display:flex;justify-content:space-between;align-items:center;background:rgba(10,10,10,0.95);backdrop-filter:blur(10px)}
-.logo{font-size:20px;font-weight:800;color:#fff;letter-spacing:-0.5px}
-.logo span{color:#E8A000}
-.nav-links{display:flex;gap:32px;list-style:none}
-.nav-links a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:14px;font-weight:500;transition:color 0.2s}
-.nav-links a:hover{color:#E8A000}
-.nav-cta{background:#E8A000;color:#0a0a0a;padding:10px 22px;border-radius:4px;font-size:14px;font-weight:700;text-decoration:none;transition:background 0.2s}
-.nav-cta:hover{background:#d49200}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,0.96);backdrop-filter:blur(10px);border-bottom:1px solid #eee}
+.logo{font-size:18px;font-weight:800;color:#1f1f1f;letter-spacing:-0.5px}
+.logo span{color:#C17817}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{color:#555;text-decoration:none;font-size:14px;font-weight:500;transition:color 0.2s}
+.nav-links a:hover{color:#C17817}
+.nav-cta{background:#1f1f1f;color:#fff;padding:10px 22px;border-radius:6px;font-size:14px;font-weight:600;text-decoration:none;transition:background 0.2s}
+.nav-cta:hover{background:#C17817}
 
 /* HERO */
-.hero{height:100vh;min-height:600px;position:relative;display:flex;align-items:center;overflow:hidden}
-.hero-bg{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1600&q=80') center/cover no-repeat;filter:brightness(0.35)}
-.hero-content{position:relative;z-index:2;padding:0 5%;max-width:720px}
-.hero-tag{display:inline-block;background:#E8A000;color:#0a0a0a;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;border-radius:2px;margin-bottom:24px}
-.hero h1{font-size:clamp(40px,6vw,72px);font-weight:900;color:#fff;line-height:1.05;letter-spacing:-1.5px;margin-bottom:20px}
-.hero h1 span{color:#E8A000}
-.hero p{font-size:18px;color:rgba(255,255,255,0.72);max-width:480px;margin-bottom:36px;line-height:1.7}
-.hero-btns{display:flex;gap:16px;flex-wrap:wrap}
-.btn-primary{background:#E8A000;color:#0a0a0a;padding:16px 32px;border-radius:4px;font-size:15px;font-weight:700;text-decoration:none;transition:background 0.2s}
-.btn-primary:hover{background:#d49200}
-.btn-secondary{border:2px solid rgba(255,255,255,0.4);color:#fff;padding:14px 30px;border-radius:4px;font-size:15px;font-weight:600;text-decoration:none;transition:all 0.2s}
-.btn-secondary:hover{border-color:#E8A000;color:#E8A000}
-.hero-stats{position:absolute;bottom:48px;left:5%;right:5%;display:flex;gap:40px;z-index:2}
-.stat-item{color:#fff}
-.stat-num{font-size:36px;font-weight:900;color:#E8A000;letter-spacing:-1px;line-height:1}
-.stat-label{font-size:13px;color:rgba(255,255,255,0.6);margin-top:4px}
+.hero{min-height:100vh;padding-top:72px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:0;overflow:hidden}
+.hero-left{padding:80px 6% 80px 6%;background:#fff}
+.hero-eyebrow{font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:#C17817;margin-bottom:20px}
+.hero h1{font-size:clamp(36px,4.5vw,58px);font-weight:900;color:#1f1f1f;line-height:1.05;letter-spacing:-1.5px;margin-bottom:20px}
+.hero p{font-size:17px;color:#555;max-width:440px;margin-bottom:36px;line-height:1.75}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn-dark{background:#1f1f1f;color:#fff;padding:15px 30px;border-radius:6px;font-size:15px;font-weight:600;text-decoration:none;transition:background 0.2s}
+.btn-dark:hover{background:#C17817}
+.btn-outline{border:2px solid #ddd;color:#1f1f1f;padding:13px 28px;border-radius:6px;font-size:15px;font-weight:600;text-decoration:none;transition:all 0.2s}
+.btn-outline:hover{border-color:#1f1f1f}
+.hero-stats{display:flex;gap:36px;margin-top:52px;padding-top:40px;border-top:1px solid #eee}
+.stat-num{font-size:32px;font-weight:900;color:#1f1f1f;letter-spacing:-1px;line-height:1}
+.stat-label{font-size:13px;color:#888;margin-top:3px}
+.hero-right{height:100vh;position:relative;overflow:hidden}
+.hero-right img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-badge{position:absolute;bottom:40px;left:-20px;background:#fff;padding:20px 24px;border-radius:8px;box-shadow:0 8px 32px rgba(0,0,0,0.12)}
+.hero-badge .b-num{font-size:28px;font-weight:900;color:#C17817;line-height:1}
+.hero-badge .b-txt{font-size:12px;color:#888;font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-top:3px}
 
-/* SECTIONS */
-section{padding:96px 5%}
-.section-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:#E8A000;margin-bottom:14px}
-.section-title{font-size:clamp(28px,4vw,44px);font-weight:800;color:#0a0a0a;letter-spacing:-1px;line-height:1.15;margin-bottom:16px}
-.section-sub{font-size:17px;color:#555;max-width:520px;line-height:1.7}
+/* ABOUT STRIP */
+.about-strip{background:#f9f7f4;padding:40px 6%;display:flex;align-items:center;gap:60px;flex-wrap:wrap}
+.about-strip p{font-size:16px;color:#444;line-height:1.75;max-width:620px}
+.about-strip-logo{font-size:22px;font-weight:900;color:#1f1f1f;white-space:nowrap;flex-shrink:0}
+.about-strip-logo span{color:#C17817}
 
 /* SERVICES */
-.services{background:#0a0a0a}
-.services .section-title{color:#fff}
-.services .section-sub{color:rgba(255,255,255,0.55)}
-.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2px;margin-top:56px}
-.service-card{background:#141414;padding:40px;position:relative;overflow:hidden;transition:background 0.3s}
-.service-card::before{content:'';position:absolute;top:0;left:0;width:3px;height:0;background:#E8A000;transition:height 0.4s ease}
-.service-card:hover{background:#1a1a1a}
-.service-card:hover::before{height:100%}
-.service-icon{width:48px;height:48px;margin-bottom:24px;opacity:0.9}
-.service-card h3{font-size:20px;font-weight:700;color:#fff;margin-bottom:12px}
-.service-card p{font-size:14px;color:rgba(255,255,255,0.5);line-height:1.7}
+.services{padding:100px 6%}
+.section-eyebrow{font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:#C17817;margin-bottom:14px}
+.section-title{font-size:clamp(28px,3.5vw,42px);font-weight:800;color:#1f1f1f;letter-spacing:-1px;line-height:1.15;margin-bottom:14px}
+.section-sub{font-size:16px;color:#666;max-width:480px;line-height:1.75;margin-bottom:56px}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.service-card{background:#f9f7f4;border-radius:10px;padding:36px;transition:background 0.3s}
+.service-card:hover{background:#f0ebe2}
+.service-icon-wrap{width:52px;height:52px;background:#fff;border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:22px;box-shadow:0 2px 8px rgba(0,0,0,0.06)}
+.service-card h3{font-size:18px;font-weight:700;color:#1f1f1f;margin-bottom:10px}
+.service-card p{font-size:14px;color:#666;line-height:1.7}
 
 /* PROJECTS */
-.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:auto;gap:16px;margin-top:56px}
-.project-card{position:relative;overflow:hidden;border-radius:4px;cursor:pointer}
-.project-card:first-child{grid-column:span 2;grid-row:span 2}
-.project-img{width:100%;height:100%;object-fit:cover;transition:transform 0.5s ease;display:block}
-.project-card:first-child .project-img{height:480px}
-.project-card:not(:first-child) .project-img{height:232px}
-.project-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.85) 0%,transparent 50%);opacity:0;transition:opacity 0.3s}
-.project-card:hover .project-overlay{opacity:1}
-.project-card:hover .project-img{transform:scale(1.04)}
-.project-info{position:absolute;bottom:0;left:0;right:0;padding:24px;transform:translateY(10px);opacity:0;transition:all 0.3s}
-.project-card:hover .project-info{transform:translateY(0);opacity:1}
-.project-info h4{color:#fff;font-size:17px;font-weight:700;margin-bottom:4px}
-.project-info p{color:#E8A000;font-size:13px;font-weight:600}
-
-/* WHY US */
-.why{background:#f8f6f2}
-.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;margin-top:56px}
-.why-img{border-radius:4px;overflow:hidden;position:relative}
-.why-img img{width:100%;height:480px;object-fit:cover;display:block}
-.why-img-badge{position:absolute;bottom:32px;left:-20px;background:#E8A000;color:#0a0a0a;padding:20px 28px;border-radius:4px}
-.why-img-badge .num{font-size:40px;font-weight:900;letter-spacing:-1px;line-height:1}
-.why-img-badge .txt{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1px}
-.why-points{display:flex;flex-direction:column;gap:32px}
-.why-point{display:flex;gap:20px;align-items:flex-start}
-.why-point-icon{width:44px;height:44px;background:#E8A000;border-radius:4px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.why-point h4{font-size:17px;font-weight:700;color:#0a0a0a;margin-bottom:6px}
-.why-point p{font-size:14px;color:#666;line-height:1.7}
-
-/* TESTIMONIALS */
-.testimonials{background:#0a0a0a}
-.testimonials .section-title{color:#fff}
-.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-top:56px}
-.testi-card{background:#141414;border-radius:4px;padding:36px;position:relative}
-.testi-card::before{content:'"';font-size:80px;color:#E8A000;opacity:0.2;position:absolute;top:16px;right:24px;font-family:Georgia,serif;line-height:1}
-.testi-text{font-size:15px;color:rgba(255,255,255,0.72);line-height:1.75;margin-bottom:24px}
-.testi-author{display:flex;align-items:center;gap:14px}
-.testi-avatar{width:44px;height:44px;border-radius:50%;background:#E8A000;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;color:#0a0a0a;flex-shrink:0}
-.testi-name{font-size:15px;font-weight:700;color:#fff}
-.testi-role{font-size:13px;color:rgba(255,255,255,0.45)}
-.stars{color:#E8A000;font-size:14px;margin-bottom:16px}
+.projects{background:#1f1f1f;padding:100px 6%}
+.projects .section-title{color:#fff}
+.projects .section-eyebrow{color:#C17817}
+.projects .section-sub{color:rgba(255,255,255,0.55)}
+.projects-grid{display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:280px 280px;gap:16px;margin-top:56px}
+.proj{border-radius:8px;overflow:hidden;position:relative;cursor:pointer}
+.proj:nth-child(1){grid-column:span 7}
+.proj:nth-child(2){grid-column:span 5}
+.proj:nth-child(3){grid-column:span 4}
+.proj:nth-child(4){grid-column:span 4}
+.proj:nth-child(5){grid-column:span 4}
+.proj img{width:100%;height:100%;object-fit:cover;transition:transform 0.5s ease;display:block}
+.proj:hover img{transform:scale(1.05)}
+.proj-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.75) 0%,transparent 55%);opacity:0;transition:opacity 0.3s}
+.proj:hover .proj-overlay{opacity:1}
+.proj-label{position:absolute;bottom:0;left:0;right:0;padding:20px;transform:translateY(8px);opacity:0;transition:all 0.3s}
+.proj:hover .proj-label{transform:translateY(0);opacity:1}
+.proj-label h4{color:#fff;font-size:16px;font-weight:700}
+.proj-label p{color:#C17817;font-size:12px;font-weight:600;margin-top:3px}
 
 /* PROCESS */
-.process-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;position:relative}
-.process-steps::before{content:'';position:absolute;top:28px;left:10%;right:10%;height:2px;background:#e8e0d0;z-index:0}
-.step{text-align:center;position:relative;z-index:1;padding:0 16px}
-.step-num{width:56px;height:56px;border-radius:50%;background:#E8A000;color:#0a0a0a;font-size:20px;font-weight:900;display:flex;align-items:center;justify-content:center;margin:0 auto 20px}
-.step h4{font-size:16px;font-weight:700;color:#0a0a0a;margin-bottom:8px}
-.step p{font-size:13px;color:#777;line-height:1.6}
+.process{background:#f9f7f4;padding:100px 6%}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;margin-top:56px}
+.process-step{position:relative}
+.step-num{font-size:48px;font-weight:900;color:#e8ddd0;letter-spacing:-2px;line-height:1;margin-bottom:16px}
+.process-step h4{font-size:16px;font-weight:700;color:#1f1f1f;margin-bottom:8px}
+.process-step p{font-size:14px;color:#666;line-height:1.7}
+
+/* TESTIMONIALS */
+.testimonials{padding:100px 6%}
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:56px}
+.testi{background:#f9f7f4;border-radius:10px;padding:36px}
+.stars{color:#C17817;font-size:14px;letter-spacing:2px;margin-bottom:16px}
+.testi-text{font-size:15px;color:#444;line-height:1.8;margin-bottom:24px;font-style:italic}
+.testi-author{display:flex;align-items:center;gap:14px}
+.avatar{width:42px;height:42px;border-radius:50%;background:#1f1f1f;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+.author-name{font-size:15px;font-weight:700;color:#1f1f1f}
+.author-role{font-size:13px;color:#888}
+
+/* CTA BAND */
+.cta-band{background:#C17817;padding:72px 6%;display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
+.cta-band h2{font-size:clamp(24px,3vw,36px);font-weight:800;color:#fff;letter-spacing:-0.5px;line-height:1.2;max-width:480px}
+.btn-white{background:#fff;color:#1f1f1f;padding:16px 32px;border-radius:6px;font-size:15px;font-weight:700;text-decoration:none;white-space:nowrap;transition:background 0.2s}
+.btn-white:hover{background:#f5f0e8}
 
 /* CONTACT */
-.contact{background:#0a0a0a}
+.contact{background:#1f1f1f;padding:100px 6%}
 .contact .section-title{color:#fff}
-.contact .section-sub{color:rgba(255,255,255,0.55)}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;margin-top:56px}
-.contact-info{display:flex;flex-direction:column;gap:32px}
-.contact-item{display:flex;gap:16px;align-items:flex-start}
-.contact-icon{width:44px;height:44px;background:#1a1a1a;border-radius:4px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.contact-item h4{font-size:14px;font-weight:600;color:rgba(255,255,255,0.5);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}
+.contact .section-eyebrow{color:#C17817}
+.contact .section-sub{color:rgba(255,255,255,0.5)}
+.contact-wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:80px;margin-top:56px;align-items:start}
+.contact-details{display:flex;flex-direction:column;gap:28px}
+.contact-item h4{font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:6px}
 .contact-item p{font-size:16px;color:#fff;font-weight:500}
-.contact-form{display:flex;flex-direction:column;gap:16px}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.form-group input,.form-group textarea,.form-group select{width:100%;background:#141414;border:1px solid #2a2a2a;border-radius:4px;padding:14px 16px;color:#fff;font-size:15px;font-family:inherit;outline:none;transition:border-color 0.2s}
-.form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:#E8A000}
-.form-group textarea{height:120px;resize:vertical}
-.form-group select option{background:#141414}
-.form-submit{background:#E8A000;color:#0a0a0a;border:none;padding:16px 32px;font-size:15px;font-weight:700;border-radius:4px;cursor:pointer;font-family:inherit;transition:background 0.2s;width:100%}
-.form-submit:hover{background:#d49200}
+.contact-form{display:flex;flex-direction:column;gap:14px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-group input,.form-group textarea,.form-group select{width:100%;background:#2a2a2a;border:1px solid #333;border-radius:6px;padding:14px 16px;color:#fff;font-size:15px;font-family:inherit;outline:none;transition:border-color 0.2s}
+.form-group input::placeholder,.form-group textarea::placeholder{color:#666}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:#C17817}
+.form-group textarea{height:110px;resize:vertical}
+.form-group select{color:#666}
+.form-group select.filled{color:#fff}
+.btn-submit{background:#C17817;color:#fff;border:none;padding:16px;font-size:15px;font-weight:700;border-radius:6px;cursor:pointer;font-family:inherit;width:100%;transition:background 0.2s}
+.btn-submit:hover{background:#a86314}
 
 /* FOOTER */
-footer{background:#060606;padding:32px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
-.footer-logo{font-size:18px;font-weight:800;color:#fff}
-.footer-logo span{color:#E8A000}
-footer p{font-size:13px;color:rgba(255,255,255,0.35)}
-.footer-links{display:flex;gap:24px}
-.footer-links a{color:rgba(255,255,255,0.4);text-decoration:none;font-size:13px;transition:color 0.2s}
-.footer-links a:hover{color:#E8A000}
+footer{background:#141414;padding:28px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.footer-logo{font-size:17px;font-weight:800;color:#fff}
+.footer-logo span{color:#C17817}
+footer p{font-size:13px;color:#444}
 
-/* MOBILE */
-@media(max-width:768px){
+/* RESPONSIVE */
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .hero-right{height:50vh}
+  .projects-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .proj:nth-child(n){grid-column:span 1}
+  .proj img,.proj{height:220px}
+  .process-grid{grid-template-columns:1fr 1fr}
+  .contact-wrap{grid-template-columns:1fr}
+  .cta-band{flex-direction:column;text-align:center}
+}
+@media(max-width:600px){
   .nav-links{display:none}
-  .hero-stats{gap:24px}
-  .stat-num{font-size:28px}
-  .projects-grid{grid-template-columns:1fr;grid-template-rows:auto}
-  .project-card:first-child{grid-column:span 1;grid-row:span 1}
-  .why-grid{grid-template-columns:1fr}
-  .process-steps{grid-template-columns:1fr 1fr}
-  .contact-grid{grid-template-columns:1fr}
   .form-row{grid-template-columns:1fr}
-  .process-steps::before{display:none}
+  .process-grid{grid-template-columns:1fr}
+  .projects-grid{grid-template-columns:1fr;grid-template-rows:auto}
 }
 </style>
 </head>
 <body>
 
-<!-- NAV -->
 <nav>
   <div class="logo">REVIVE<span>.</span></div>
   <ul class="nav-links">
     <li><a href="#services">Services</a></li>
     <li><a href="#projects">Projects</a></li>
-    <li><a href="#about">Why Us</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
   <a href="#contact" class="nav-cta">Get a Quote</a>
@@ -167,231 +164,208 @@ footer p{font-size:13px;color:rgba(255,255,255,0.35)}
 
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-bg"></div>
-  <div class="hero-content">
-    <div class="hero-tag">Auckland Builders</div>
-    <h1>Built to Last.<br><span>Built Right.</span></h1>
-    <p>Revive Construction delivers exceptional residential and commercial builds across Auckland. No shortcuts. No surprises.</p>
+  <div class="hero-left">
+    <div class="hero-eyebrow">Auckland Residential Builders</div>
+    <h1>We build homes<br>people love<br>coming back to.</h1>
+    <p>Revive Construction handles renovations, extensions, and new builds across Auckland. Straight-talking, quality work, no stress.</p>
     <div class="hero-btns">
-      <a href="#contact" class="btn-primary">Get a Free Quote</a>
-      <a href="#projects" class="btn-secondary">View Our Work</a>
+      <a href="#contact" class="btn-dark">Get a Free Quote</a>
+      <a href="#projects" class="btn-outline">See Our Work</a>
+    </div>
+    <div class="hero-stats">
+      <div><div class="stat-num">10+</div><div class="stat-label">Years Building</div></div>
+      <div><div class="stat-num">150+</div><div class="stat-label">Auckland Homes</div></div>
+      <div><div class="stat-num">LBP</div><div class="stat-label">Licensed Practitioners</div></div>
     </div>
   </div>
-  <div class="hero-stats">
-    <div class="stat-item"><div class="stat-num">12+</div><div class="stat-label">Years Experience</div></div>
-    <div class="stat-item"><div class="stat-num">200+</div><div class="stat-label">Projects Completed</div></div>
-    <div class="stat-item"><div class="stat-num">100%</div><div class="stat-label">Licensed & Insured</div></div>
+  <div class="hero-right">
+    <img src="https://images.unsplash.com/photo-1558036117-15d82a90b9b1?w=900&q=85" alt="Residential construction Auckland">
+    <div class="hero-badge">
+      <div class="b-num">5★</div>
+      <div class="b-txt">Google Rated</div>
+    </div>
   </div>
 </section>
 
+<!-- ABOUT STRIP -->
+<div class="about-strip">
+  <div class="about-strip-logo">REVIVE<span>.</span></div>
+  <p>We're a small Auckland team that takes on the projects we know we can do well. Every job gets our full attention, from the first conversation through to the day we hand you the keys.</p>
+</div>
+
 <!-- SERVICES -->
 <section class="services" id="services">
-  <div class="section-tag">What We Do</div>
-  <div class="section-title" style="color:#fff">Full-Service Construction<br>From Concept to Completion</div>
-  <div class="section-sub">We handle every stage of your build so you don't have to coordinate a dozen different trades.</div>
+  <div class="section-eyebrow">What We Do</div>
+  <div class="section-title">Residential building,<br>done properly.</div>
+  <div class="section-sub">We focus on what we're good at — residential work in Auckland.</div>
   <div class="services-grid">
     <div class="service-card">
-      <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="#E8A000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="18" width="36" height="24" rx="2"/><path d="M6 22L24 8l18 14"/><rect x="18" y="30" width="12" height="12"/></svg>
-      <h3>New Builds</h3>
-      <p>Full residential builds from foundation to finishing. We manage consents, engineering, and every trade on your behalf.</p>
-    </div>
-    <div class="service-card">
-      <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="#E8A000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 40V20l16-12 16 12v20"/><rect x="16" y="28" width="6" height="12"/><rect x="26" y="28" width="6" height="12"/><path d="M4 40h40"/></svg>
+      <div class="service-icon-wrap">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C17817" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      </div>
       <h3>Renovations</h3>
-      <p>Transform your existing home. Extensions, reconfigurations, and full interior renovations done properly the first time.</p>
+      <p>Kitchens, bathrooms, open plan living. We'll transform your existing home without the chaos.</p>
     </div>
     <div class="service-card">
-      <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="#E8A000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="40" height="28" rx="2"/><path d="M4 18h40M16 10v28M32 10v28"/></svg>
-      <h3>Commercial Fit-Out</h3>
-      <p>Office, retail, and hospitality fit-outs built to spec, on schedule, with minimal disruption to your operation.</p>
+      <div class="service-icon-wrap">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C17817" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+      </div>
+      <h3>Extensions</h3>
+      <p>Need more space? We add rooms, second levels, and garages that look like they were always there.</p>
     </div>
     <div class="service-card">
-      <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="#E8A000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 4v8M8 24H4m40 0h-4M12 12l-6 6m28-6l6 6"/><circle cx="24" cy="24" r="10"/><path d="M24 34v8"/></svg>
-      <h3>Project Management</h3>
-      <p>We run your build end to end — scheduling, procurement, subcontractors, and council compliance all handled for you.</p>
+      <div class="service-icon-wrap">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C17817" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+      </div>
+      <h3>New Builds</h3>
+      <p>From a bare section to a finished home. We manage the build so you don't have to.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon-wrap">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C17817" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+      </div>
+      <h3>Consents & Planning</h3>
+      <p>We handle the council paperwork, building consents, and engineer sign-offs. You don't need to know any of it.</p>
     </div>
   </div>
 </section>
 
 <!-- PROJECTS -->
-<section id="projects" style="padding:96px 5%">
-  <div class="section-tag">Our Work</div>
-  <div class="section-title">Recent Projects</div>
-  <div class="section-sub">A selection of completed builds across Auckland.</div>
+<section class="projects" id="projects">
+  <div class="section-eyebrow">Our Work</div>
+  <div class="section-title" style="color:#fff">Recent Builds</div>
+  <div class="section-sub">A selection of homes we've worked on across Auckland.</div>
   <div class="projects-grid">
-    <div class="project-card">
-      <img class="project-img" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=900&q=80" alt="Modern residential build">
-      <div class="project-overlay"></div>
-      <div class="project-info"><h4>Remuera Residence</h4><p>New Build — 4BR Family Home</p></div>
+    <div class="proj">
+      <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=900&q=85" alt="Auckland new build">
+      <div class="proj-overlay"></div>
+      <div class="proj-label"><h4>West Auckland New Build</h4><p>4 Bedroom Family Home</p></div>
     </div>
-    <div class="project-card">
-      <img class="project-img" src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&q=80" alt="Commercial construction">
-      <div class="project-overlay"></div>
-      <div class="project-info"><h4>CBD Office Fit-Out</h4><p>Commercial — 800sqm</p></div>
+    <div class="proj">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=700&q=85" alt="Home renovation">
+      <div class="proj-overlay"></div>
+      <div class="proj-label"><h4>Titirangi Renovation</h4><p>Full Interior Remodel</p></div>
     </div>
-    <div class="project-card">
-      <img class="project-img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Renovation project">
-      <div class="project-overlay"></div>
-      <div class="project-info"><h4>Ponsonby Renovation</h4><p>Full Interior Renovation</p></div>
+    <div class="proj">
+      <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=600&q=85" alt="Kitchen renovation">
+      <div class="proj-overlay"></div>
+      <div class="proj-label"><h4>North Shore Kitchen</h4><p>Kitchen & Living Extension</p></div>
     </div>
-    <div class="project-card">
-      <img class="project-img" src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&q=80" alt="New build">
-      <div class="project-overlay"></div>
-      <div class="project-info"><h4>Hobsonville Point</h4><p>Townhouse Development</p></div>
+    <div class="proj">
+      <img src="https://images.unsplash.com/photo-1534237710431-e2fc698436d0?w=600&q=85" alt="Bathroom renovation">
+      <div class="proj-overlay"></div>
+      <div class="proj-label"><h4>Remuera Bathroom</h4><p>Master Ensuite Renovation</p></div>
     </div>
-    <div class="project-card">
-      <img class="project-img" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" alt="Luxury build">
-      <div class="project-overlay"></div>
-      <div class="project-info"><h4>Herne Bay Extension</h4><p>Two-Storey Extension</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- WHY US -->
-<section class="why" id="about">
-  <div class="section-tag">Why Revive</div>
-  <div class="section-title">The Difference Is in<br>the Details</div>
-  <div class="why-grid">
-    <div class="why-img">
-      <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80" alt="Revive Construction team at work">
-      <div class="why-img-badge">
-        <div class="num">12+</div>
-        <div class="txt">Years in Auckland</div>
-      </div>
-    </div>
-    <div class="why-points">
-      <div class="why-point">
-        <div class="why-point-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-        </div>
-        <div>
-          <h4>Fixed-Price Contracts</h4>
-          <p>No surprise bills. We price it properly upfront and stick to it. Variations are agreed in writing before work starts.</p>
-        </div>
-      </div>
-      <div class="why-point">
-        <div class="why-point-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-        </div>
-        <div>
-          <h4>On-Time Delivery</h4>
-          <p>We build realistic programmes and manage our subbies to hit them. Your project finishes when we said it would.</p>
-        </div>
-      </div>
-      <div class="why-point">
-        <div class="why-point-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        </div>
-        <div>
-          <h4>Licensed Building Practitioners</h4>
-          <p>All work carried out by or supervised by Licensed Building Practitioners. Fully insured, council-compliant, every time.</p>
-        </div>
-      </div>
-      <div class="why-point">
-        <div class="why-point-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-        </div>
-        <div>
-          <h4>One Point of Contact</h4>
-          <p>Your project manager is reachable throughout the build. No chasing. No being passed around. One person, accountable.</p>
-        </div>
-      </div>
+    <div class="proj">
+      <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=85" alt="Home extension">
+      <div class="proj-overlay"></div>
+      <div class="proj-label"><h4>Kumeu Extension</h4><p>Double Garage & Bedroom</p></div>
     </div>
   </div>
 </section>
 
 <!-- PROCESS -->
-<section style="background:#fff;padding:96px 5%">
-  <div class="section-tag">How It Works</div>
-  <div class="section-title">Simple. Transparent. Professional.</div>
-  <div class="process-steps">
-    <div class="step"><div class="step-num">1</div><h4>Initial Consultation</h4><p>We meet on site, understand your vision, and discuss what's realistic for your budget and timeframe.</p></div>
-    <div class="step"><div class="step-num">2</div><h4>Detailed Quote</h4><p>You receive a comprehensive fixed-price quote. No hidden costs, no vague allowances.</p></div>
-    <div class="step"><div class="step-num">3</div><h4>Consents & Planning</h4><p>We handle the paperwork — building consents, engineering sign-offs, and council requirements.</p></div>
-    <div class="step"><div class="step-num">4</div><h4>Build & Handover</h4><p>Construction begins. You get regular updates. We finish on time and hand over a build you're proud of.</p></div>
+<section class="process">
+  <div class="section-eyebrow">How It Works</div>
+  <div class="section-title">Simple from start to finish.</div>
+  <div class="section-sub">No jargon. No surprises. Just a clear process from your first call to your last inspection.</div>
+  <div class="process-grid">
+    <div class="process-step">
+      <div class="step-num">01</div>
+      <h4>We Meet On Site</h4>
+      <p>You show us what you want. We have an honest conversation about what's possible and what things cost.</p>
+    </div>
+    <div class="process-step">
+      <div class="step-num">02</div>
+      <h4>You Get a Clear Quote</h4>
+      <p>A detailed, fixed-price quote you can actually understand. No hidden extras, no vague allowances.</p>
+    </div>
+    <div class="process-step">
+      <div class="step-num">03</div>
+      <h4>We Handle the Paperwork</h4>
+      <p>Consents, engineering, inspections. We know what's needed and we take care of it.</p>
+    </div>
+    <div class="process-step">
+      <div class="step-num">04</div>
+      <h4>We Build It Right</h4>
+      <p>Regular updates, no disappearing acts. When we're done, you'll know it's been done properly.</p>
+    </div>
   </div>
 </section>
 
 <!-- TESTIMONIALS -->
 <section class="testimonials">
-  <div class="section-tag">Client Stories</div>
-  <div class="section-title" style="color:#fff">What Our Clients Say</div>
+  <div class="section-eyebrow">What Clients Say</div>
+  <div class="section-title">Heard it from the people<br>we've worked for.</div>
   <div class="testi-grid">
-    <div class="testi-card">
+    <div class="testi">
       <div class="stars">★★★★★</div>
-      <p class="testi-text">Revive built our new home in Remuera from the ground up. They were upfront about every cost, kept us informed throughout, and delivered a house we absolutely love. Zero drama from start to finish.</p>
-      <div class="testi-author"><div class="testi-avatar">SH</div><div><div class="testi-name">Sarah H.</div><div class="testi-role">New Build Client, Remuera</div></div></div>
+      <p class="testi-text">We went through two other builders before finding Revive. The difference was night and day. They told us exactly what was happening at every stage and the finish quality is outstanding.</p>
+      <div class="testi-author"><div class="avatar">KM</div><div><div class="author-name">Kate M.</div><div class="author-role">Renovation, Titirangi</div></div></div>
     </div>
-    <div class="testi-card">
+    <div class="testi">
       <div class="stars">★★★★★</div>
-      <p class="testi-text">We've used three different builders over the years. Revive is the first one that actually finished on time and on budget. The quality of the joinery and finishing is exceptional.</p>
-      <div class="testi-author"><div class="testi-avatar">MT</div><div><div class="testi-name">Mark T.</div><div class="testi-role">Renovation Client, Ponsonby</div></div></div>
+      <p class="testi-text">Got three quotes. Revive was upfront about why they priced it the way they did. Came in on time, on budget, and the kitchen looks incredible. Would use them again without question.</p>
+      <div class="testi-author"><div class="avatar">BT</div><div><div class="author-name">Ben T.</div><div class="author-role">Kitchen & Living, North Shore</div></div></div>
     </div>
-    <div class="testi-card">
+    <div class="testi">
       <div class="stars">★★★★★</div>
-      <p class="testi-text">Our office fit-out had a hard deadline — we were moving in whether it was done or not. Revive hit the date with a week to spare. Professional team, great communication, outstanding result.</p>
-      <div class="testi-author"><div class="testi-avatar">JL</div><div><div class="testi-name">Jennifer L.</div><div class="testi-role">Commercial Client, CBD Auckland</div></div></div>
+      <p class="testi-text">Building a new home is stressful enough. These guys made it as painless as it could be. Honest, hardworking, and they left the site tidy every single day.</p>
+      <div class="testi-author"><div class="avatar">SL</div><div><div class="author-name">Sarah L.</div><div class="author-role">New Build, West Auckland</div></div></div>
     </div>
   </div>
 </section>
 
+<!-- CTA BAND -->
+<div class="cta-band">
+  <h2>Ready to get started? Let's talk about your project.</h2>
+  <a href="#contact" class="btn-white">Get a Free Quote</a>
+</div>
+
 <!-- CONTACT -->
 <section class="contact" id="contact">
-  <div class="section-tag">Get In Touch</div>
-  <div class="section-title" style="color:#fff">Start Your Project</div>
-  <div class="section-sub">Tell us what you're building. We'll get back to you within one business day.</div>
-  <div class="contact-grid">
-    <div class="contact-info">
-      <div class="contact-item">
-        <div class="contact-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8A000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.17 1.15 2 2 0 012.15 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.18 6.18l1.27-.45a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
-        <div><h4>Phone</h4><p>021 XXX XXXX</p></div>
-      </div>
-      <div class="contact-item">
-        <div class="contact-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8A000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
-        <div><h4>Email</h4><p>info@reviveconstruction.co.nz</p></div>
-      </div>
-      <div class="contact-item">
-        <div class="contact-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8A000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-        <div><h4>Location</h4><p>Auckland, New Zealand<br>Serving all of Auckland</p></div>
-      </div>
-      <div class="contact-item">
-        <div class="contact-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8A000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
-        <div><h4>Response Time</h4><p>Within 1 business day</p></div>
-      </div>
+  <div class="section-eyebrow">Get In Touch</div>
+  <div class="section-title" style="color:#fff">Tell us what<br>you're planning.</div>
+  <div class="section-sub">We'll get back to you within one business day.</div>
+  <div class="contact-wrap">
+    <div class="contact-details">
+      <div class="contact-item"><h4>Phone</h4><p>021 XXX XXXX</p></div>
+      <div class="contact-item"><h4>Email</h4><p>hello@reviveconstruction.co.nz</p></div>
+      <div class="contact-item"><h4>Area</h4><p>Servicing all of Auckland</p></div>
+      <div class="contact-item"><h4>Hours</h4><p>Mon–Fri 7am–5pm</p></div>
+      <div class="contact-item"><h4>Instagram</h4><p>@reviveconstruction.akl</p></div>
     </div>
     <form class="contact-form" onsubmit="return false">
       <div class="form-row">
-        <div class="form-group"><input type="text" placeholder="First Name" required></div>
-        <div class="form-group"><input type="text" placeholder="Last Name" required></div>
+        <div class="form-group"><input type="text" placeholder="First name" required></div>
+        <div class="form-group"><input type="text" placeholder="Last name" required></div>
       </div>
-      <div class="form-group"><input type="email" placeholder="Email Address" required></div>
-      <div class="form-group"><input type="tel" placeholder="Phone Number"></div>
+      <div class="form-group"><input type="email" placeholder="Email address" required></div>
+      <div class="form-group"><input type="tel" placeholder="Phone number"></div>
       <div class="form-group">
-        <select>
-          <option value="" disabled selected>Type of Project</option>
+        <select id="project-type">
+          <option value="" disabled selected>Type of project</option>
+          <option>Renovation</option>
+          <option>Extension</option>
           <option>New Build</option>
-          <option>Renovation / Extension</option>
-          <option>Commercial Fit-Out</option>
-          <option>Project Management</option>
           <option>Other</option>
         </select>
       </div>
-      <div class="form-group"><textarea placeholder="Tell us about your project — location, scope, and timeframe if you know it"></textarea></div>
-      <button type="submit" class="form-submit">Send Enquiry</button>
+      <div class="form-group"><textarea placeholder="Tell us a bit about what you're thinking — location, what you want done, rough timeframe"></textarea></div>
+      <button type="submit" class="btn-submit">Send Enquiry</button>
     </form>
   </div>
 </section>
 
-<!-- FOOTER -->
 <footer>
   <div class="footer-logo">REVIVE<span>.</span></div>
-  <p>© 2025 Revive Construction Ltd. Auckland, New Zealand.</p>
-  <div class="footer-links">
-    <a href="#services">Services</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </div>
+  <p>© 2025 Revive Construction Ltd · Auckland, New Zealand</p>
 </footer>
 
+<script>
+document.getElementById('project-type').addEventListener('change', function(){
+  this.classList.add('filled');
+});
+</script>
 </body>
 </html>
